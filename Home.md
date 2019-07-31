@@ -1,3 +1,3 @@
 ## About the sensor
 
-The Nortek DVL1000 is a [_Doppler Velocity Log_](https://en.wikipedia.org/wiki/Acoustic_Doppler_current_profiler#DVL) developed by [Nortek](https://www.nortekgroup.com/). The product can be found [here](https://www.nortekgroup.com/products/dvl-1000-300m).
+The [Nortek DVL1000 - 300m](https://www.nortekgroup.com/products/dvl-1000-300m) is a _Doppler Velocity Log_ developed by Nortek
